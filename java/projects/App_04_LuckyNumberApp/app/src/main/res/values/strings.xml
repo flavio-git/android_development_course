@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Lucky Number App</string>
+    <string name="main_message">Welcome to Lucky Number</string>
+    <string name="ed_user_name_hint">Please enter your name</string>
+    <string name="btn_generate_number_text">Wish me a Luck!</string>
+    <string name="img_dice_description">Simple dice image</string>
+    <string name="btn_share_lucky_number_text">Share my Lucky Number!</string>
+</resources>
