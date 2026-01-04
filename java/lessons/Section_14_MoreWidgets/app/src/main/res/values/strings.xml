@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">More Widgets</string>
+    <string-array name="spinner_values">
+        <item>Java</item>
+        <item>Kotlin</item>
+        <item>C#</item>
+        <item>Python</item>
+        <item>JavaScript</item>
+    </string-array>
+</resources>
